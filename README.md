@@ -29,7 +29,7 @@ The agent provides a clean chat interface while executing complex backend logic.
 ## 🛠️ Tech Stack
 * **Workflow Engine:** n8n (Self-hosted)
 * **LLM Provider:** OpenRouter (GPT-4 / Claude 3)
-* **APIs & Integrations:** Google Calendar API, Gmail API, Google Sheets API, SerpApi
+* **APIs & Integrations:** Google Calendar API, Gmail API, Google Sheets API 
 * **Tunneling (Optional):** ngrok (for external webhook access)
 
 ## ⚙️ Local Setup
